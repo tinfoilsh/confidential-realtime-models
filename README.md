@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-realtime-models
 
 Tinfoil enclave that colocates four audio models on a single H200 plus a
